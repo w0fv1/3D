@@ -12,7 +12,7 @@
 ## 目录约定
 
 - 仓库只跟踪 `README.md` 与 `.gitignore`，其余内容一律忽略。
-- 各版本的打印参数、附件和 SHA-256 校验文件见对应 Release。部分版本只提供本地排盘工具，所需的原始工程见下表。
+- 各版本的打印参数、附件和 SHA-256 校验文件见对应 Release。部分版本只提供本地生成或排盘工具，所需的原始工程见下表。
 - 源网格、脚本、切片、试摆等中间文件不入库。
 
 ## 模型来源与许可
@@ -21,6 +21,7 @@
 
 | Release | 原造型 | 原作者 | 来源 | 许可 |
 |---|---|---|---|---|
+| Scraper V6 | 打印板取件铲（刮刀） | zrispi | [MakerWorld 3177574](https://makerworld.com.cn/zh/models/3177574-gua-dao#profileId-3746403) | Standard Digital File License |
 | Egg-Carton-Clicker V1 | 迷你蛋盒按压玩具 | PrintiPop | [无挂环版（nonkeychain）](https://makerworld.com.cn/zh/models/2922810-mi-ni-dan-he-an-ya-wan-ju#profileId-3426824) | Standard Digital File License |
 | Cheese-Clicker V1 | 四宫格奶酪点击器 | 快乐小鸡 | [普通底座](https://makerworld.com.cn/zh/models/2673736-nai-luo-dian-ji-qi-mao-rong-di-zuo-si-gong-ge#profileId-3221535) · [优化键帽](https://makerworld.com.cn/zh/models/2673736-nai-luo-dian-ji-qi-mao-rong-di-zuo-si-gong-ge#profileId-3221537) | MakerWorld Exclusive License |
 | Switch-Bin V1 | 键盘轴体收纳盒（无凹槽平盖版本） | Brian Lai | [MakerWorld 3190843](https://makerworld.com.cn/zh/models/3190843#profileId-3854304) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，仅限非商业使用 |
