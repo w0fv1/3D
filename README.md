@@ -36,7 +36,6 @@
 | FDM-Test V1 | 全能 3D 极限测试 | Pgonzalez | 原 3MF 元数据（`ksr+FDMTest.3mf`） | Standard Digital File License |
 | Storage-Box V1 / [V2](https://github.com/w0fv1/3D/releases/tag/Storage-Box-V2) / [V3](https://github.com/w0fv1/3D/releases/tag/Storage-Box-V3) | 可堆叠收纳盒 | atans | 原 3MF 元数据（`storage_box_stackable.3mf`），V2、V3 使用 [V1 工程](https://github.com/w0fv1/3D/releases/tag/Storage-Box-V1) | Standard Digital File License |
 | Palette V1 / [V2](https://github.com/w0fv1/3D/releases/tag/Palette-V2) / [V3](https://github.com/w0fv1/3D/releases/tag/Palette-V3) | 参数化调色平板 | 本仓库自制 | — | — |
-
 | [Laptop-Stand V3](https://github.com/w0fv1/3D/releases/tag/Laptop-Stand-V3) | 垂直笔记本电脑支架（17.2 mm 韧性版） | Alexyz（参考设计） | [MakerWorld 1340220](https://makerworld.com.cn/models/1340220) | 原参考设计为 Standard Digital File License，原文件权利归原作者所有。V3 为独立参数化几何重建。 |
 
 Switch-Bin V1 基于 Brian Lai 的设计，加厚盒壁、底板和平盖，保留原卡扣配合面。V2 在 V1 基础上修圆平盖外沿与盒底，沿用 CC BY-NC 4.0。V3 保留 V2 的造型，调整首层参数。蛋盒和奶酪点击器的原始 3MF 请从上表的对应链接下载。原始文件中的作者与许可字段保持不变。
